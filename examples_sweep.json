@@ -1,0 +1,1 @@
+{"name": "freq-amp-sweep", "sweep": {"freqs": [1e6, 2e6, 5e6], "amps": [0.5, 1.0], "repeats": 3, "settle_s": 0.01}}
